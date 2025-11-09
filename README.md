@@ -1,109 +1,132 @@
-# Support Desk MERN App
 
-Welcome to the Support Desk MERN (MongoDB, Express, React, Node.js) application! This project aims to provide a support ticket management system using the MERN stack.
+# Service Desk MERN Application
 
-## Live Demo
+Welcome to the **Service Desk MERN (MongoDB, Express, React, Node.js)** application!
+This project is developed by **Himanshu Patro** and provides a complete support ticket management system built using the MERN stack.
 
-Check out the live demo of the application [here](https://vaibhav-support-desk.onrender.com/).
+---
 
-## Table of Contents
+## 📚 Table of Contents
 
-- [Description](#description)
-- [Features](#features)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Technologies Used](#technologies-used)
-- [Contributing](#contributing)
-- [License](#license)
+* [Description](#description)
+* [Features](#features)
+* [Installation](#installation)
+* [Usage](#usage)
+* [Technologies Used](#technologies-used)
+* [Contributing](#contributing)
+* [License](#license)
 
-## Description
+---
 
-The Support Desk MERN App is a web application that allows users to submit support tickets for issues they encounter. It helps in managing and tracking support requests efficiently. The app is built using the MERN stack, providing a smooth and seamless user experience.
+## 🧾 Description
 
-## Features
+The **Service Desk MERN Application** is a web-based support system designed to streamline ticket management for users and administrators.
+It enables users to raise service or support tickets while allowing admins to manage, update, and resolve them efficiently — all through a clean and responsive interface.
 
-- User authentication and authorization
-- Create, view, and manage support tickets
-- Assign tickets to team members
-- Real-time updates on ticket status
-- User-friendly interface
-- Mobile-responsive design
+---
 
-## Installation
+## ✨ Features
 
-To run the application locally, follow these steps:
+* 🔐 **User Authentication & Authorization** (JWT-based login/signup)
+* 🎫 **Create, View & Manage Tickets**
+* 🧑‍💼 **Admin Dashboard for Ticket Management**
+* 🕒 **Real-Time Ticket Status Updates**
+* 📱 **Responsive and Modern UI using React & Tailwind CSS**
+* 💬 **Alerts and Notifications for Key Actions**
 
-1. Clone the repository:
+---
 
-```bash
-git clone https://github.com/mvaibhav77/support-desk-react.git
-```
+## ⚙️ Installation
 
-2. Navigate to the project directory:
+Follow these steps to run the application locally:
 
-```bash
-cd support-desk-react
-```
+1. **Clone the repository:**
 
-3. Install the dependencies for both the server and the client:
+   ```bash
+   git clone https://github.com/hopstreax/Service_Desk_Application.git
+   ```
 
-```bash
-# Install server dependencies
-npm install
+2. **Navigate to the project directory:**
 
-# Install client dependencies
-cd ./client
-npm install
-```
+   ```bash
+   cd Service_Desk_Application
+   ```
 
-4. Set up the environment variables:
+3. **Install dependencies for both client and server:**
 
-   - Rename `.env.example` to `.env` in both the `server` and `client` directories.
-   - Fill in the required environment variables in the `.env` files.
-  ```bash
-  JWT_SECRET = something
-  MONGO_URI = mongo db cluster connection link
-  ```
-    
+   ```bash
+   # Install server dependencies
+   npm install
 
-5. Start the development server(from root directory):
+   # Move into client directory and install frontend dependencies
+   cd client
+   npm install
+   ```
 
-```bash
-# Start development application
-npm run dev
+4. **Set up environment variables:**
 
-# Start the server only
-npm run server
+   * Rename `.env.example` to `.env` in both the `server` and `client` directories.
+   * Add your configuration values:
 
-# Start the client only
-npm run client
-```
+     ```bash
+     MONGO_URI = your_mongodb_connection_string
+     JWT_SECRET = your_jwt_secret_key
+     PORT = 5000
+     ```
 
-The app will be available at [http://localhost:3000](http://localhost:3000) in your browser.
+5. **Run the development server (from root directory):**
 
-## Usage
+   ```bash
+   # Run both client and server concurrently
+   npm run dev
 
-- Register or login to access the support ticket dashboard.
-- Click on "Create Ticket" to submit a new support ticket.
-- View and manage existing tickets from the dashboard.
-- Assign tickets to team members for resolution.
-- Receive real-time updates on ticket status changes.
+   # OR start individually
+   npm run server   # for backend
+   npm run client   # for frontend
+   ```
 
-## Technologies Used
+6. **Access the app:**
+   Open your browser and visit → [http://localhost:3000](http://localhost:3000)
 
-- (M)ongoDB
-- (E)xpress.js
-- (R)eact
-- (N)ode.js
+---
 
-## Contributing
+## 🧑‍💻 Usage
 
-Contributions to this project are welcome! If you find any issues or want to add new features, please submit a pull request.
+* Register or login to access the dashboard.
+* Create a new ticket with issue details.
+* Track your ticket’s progress and view status updates.
+* Admin users can view, assign, update, or close tickets.
+* Get notified about status changes and updates in real time.
 
-## License
+---
+
+## 🛠️ Technologies Used
+
+* **MongoDB** – NoSQL database for data storage
+* **Express.js** – Backend framework for API handling
+* **React.js** – Frontend library for building the UI
+* **Node.js** – Runtime environment for server-side logic
+* **Tailwind CSS** – Styling and responsive design
+* **bcrypt.js** – Password hashing for security
+* **JWT (JSON Web Tokens)** – Authentication and authorization
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+If you’d like to improve the app, fix a bug, or suggest new features, feel free to fork this repository and submit a pull request.
+
+---
+
+## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-Thank you for checking out the Support Desk MERN App! If you have any questions or suggestions, feel free to [open an issue](https://github.com/mvaibhav77/support-desk-react/issues). Happy coding!
+### 👋 Developed by
+
+**Himanshu Patro**
+*Computer Science & Information Technology Student @ ITER, SOA University*
+
